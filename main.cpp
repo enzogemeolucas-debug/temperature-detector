@@ -307,22 +307,22 @@ void loop(){
   if (t >= 32){
     display.drawBitmap(10, 0, fire, 128, 64, SSD1306_WHITE);
     display.display();
-    digitalWrite(RELE, HIGH);
+    digitalWrite(RELE, LOW);
   }
   else if (t >= 25) {
     display.drawBitmap(10, 0, sun, 128, 64, SSD1306_WHITE);
     display.display();
-    digitalWrite(RELE, LOW);
+    digitalWrite(RELE, HIGH);
   }
   else if (t <= 15){ 
     display.drawBitmap(10, 0, snow, 128, 64, SSD1306_WHITE);
     display.display();
-    digitalWrite(RELE, LOW);
+    digitalWrite(RELE, HIGH);
   }
   else{
     display.drawBitmap(10, 0, ameno, 128, 64, SSD1306_WHITE);
     display.display();
-    digitalWrite(RELE, LOW);
+    digitalWrite(RELE, HIGH);
   }
   delay(2000);
   display.clearDisplay();
